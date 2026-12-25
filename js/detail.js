@@ -1,0 +1,3 @@
+let lang=0;try{lang=+(localStorage.getItem('shabbies-lang')==='1')}catch{}
+function change(){document.documentElement.lang=lang?'sw':'en';document.querySelectorAll('[data-sw]').forEach(s=>{s.dataset.en??=s.textContent;s.textContent=lang?s.dataset.sw:s.dataset.en});document.querySelector('#lang').textContent=lang?'English':'Kiswahili'}
+document.querySelector('#lang').onclick=()=>{lang=1-lang;try{localStorage.setItem('shabbies-lang',lang)}catch{}change()};change()
