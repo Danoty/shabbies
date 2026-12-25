@@ -1,1 +1,147 @@
-
+<!doctype html>
+<html lang=en>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width, initial-scale=1">
+<title>Shabbies Homecare Solutions | Home & Hotel Staffing</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/logo.svg">
+<meta name="description" content="Request house help, a house manager or hotel assistants from Shabbies Homecare Solutions. Discuss your location, schedule and staffing needs directly with Mercy.">
+<header>
+<img src="images/logo.svg" alt="Shabbies Homecare Solutions">
+<nav>
+<a href="#services">Services</a>
+<a href="#how">How it works</a>
+<a href="#faq">FAQs</a>
+<a href="#contact">Contact</a>
+</nav>
+<button onclick="ask(current)">Find staff ↗</button>
+<button class=menu aria-label="Toggle navigation" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('open'))">☰</button>
+</header>
+<section>
+<main>
+<small>◆ &nbsp; Household & hotel staffing</small>
+<h1>Your home<br>
+<em>made easy.</em>
+</h1>
+<p>Find house help, house managers and assistants for your home, hotel or workplace. Talk directly with Mercy about the duties, schedule and experience you need.</p>
+<div class=actions>
+<button onclick="ask(current)">Request staff &nbsp; →</button>
+<a href="https://wa.me/254721352929">Chat on WhatsApp ↗</a>
+</div>
+</main>
+<figure aria-label="Staffing services" aria-roledescription="carousel">
+<div class="frame">
+<div class="track">
+<img src="images/help.jpg" alt="Cleaning a kitchen counter">
+<img src="images/manager.jpg" alt="Checking household inventory">
+<img src="images/hotel.jpg" alt="Preparing a hotel guest room">
+</div>
+</div>
+<figcaption>
+<span id="caption">House help</span>
+<button aria-label="Previous photo" id="prev">‹</button>
+<button id="play" aria-label="Pause slideshow">Ⅱ</button>
+<button aria-label="Next photo" id="next">›</button>
+</figcaption>
+</figure>
+</section>
+<article id=services>
+<small>Our services</small>
+<h2>Who do you need?</h2>
+<p>Choose the closest match. These are examples of duties you can discuss with Mercy.</p>
+<div class=grid>
+</div>
+</article>
+<section id=how>
+<h2>How it works</h2>
+<aside>
+<details open>
+<summary>01 &nbsp; Describe the role</summary>
+<p>Choose a service and share your location, duties and preferred schedule.</p>
+</details>
+<details>
+<summary>02 &nbsp; Talk with Mercy</summary>
+<p>Review your request in WhatsApp and send it to Mercy to discuss availability and costs.</p>
+</details>
+<details>
+<summary>03 &nbsp; Agree on the details</summary>
+<p>Discuss the match, confirm responsibilities and agree on a start date before proceeding.</p>
+</details>
+</aside>
+</section>
+<section id=faq>
+<div>
+<small>Before you hire</small>
+<h2>Common questions</h2>
+<a href="https://wa.me/254721352929">Ask Mercy on WhatsApp ↗</a>
+</div>
+<aside>
+<details open>
+<summary>How much will it cost?</summary>
+<p>Share the duties, working hours and location. Ask Mercy to confirm pay, any placement fees and payment terms in writing before agreeing.</p>
+</details>
+<details>
+<summary>Can I request live-in or part-time help?</summary>
+<p>Select your preferred arrangement in the request form. Mercy can discuss which options are available in your area.</p>
+</details>
+<details>
+<summary>What checks should I ask about?</summary>
+<p>Ask which identity and reference checks have been completed for the candidate. Discuss previous experience and arrange an interview before making a decision.</p>
+</details>
+<details>
+<summary>Can I request several hotel assistants?</summary>
+<p>Include the number of staff, shift times, room count and expected duties in your message so Mercy can check availability.</p>
+</details>
+<details>
+<summary>Does sending a request confirm a booking?</summary>
+<p>No. The form prepares a WhatsApp message. Review it and tap Send to start the conversation. Confirm availability and terms directly with Mercy.</p>
+</details>
+</aside>
+</section>
+<footer id=contact>
+<strong>Contact Mercy</strong>
+<a href="https://wa.me/254721352929">WhatsApp 0721352929</a>
+<a href="mailto:mercywadenya83@gmail.com">mercywadenya83@gmail.com</a>
+<p>© Shabbies Homecare Solutions · AI-generated photos for illustration only.</p>
+</footer>
+<div id="quick">
+<a href="tel:+254721352929">Call Mercy</a>
+<button onclick="ask(current)">Request staff</button>
+</div>
+<dialog aria-label="Staff request">
+<button class=close aria-label="Close" onclick="box.close()">✕</button>
+<h3>Request staff</h3>
+<form>
+<label>Service<select id=job>
+</select>
+</label>
+<label>Location<input id=place required placeholder="Town or neighbourhood">
+</label>
+<label>Work setting<select id="setting">
+<option>Home</option>
+<option>Hotel</option>
+<option>Other workplace</option>
+</select>
+</label>
+<label>Preferred arrangement<select id="schedule">
+<option>Open to discussion</option>
+<option>Live-in</option>
+<option>Live-out</option>
+<option>Part-time</option>
+<option>Shift work</option>
+</select>
+</label>
+<label>Staff needed<input id="count" type="number" min="1" required value="1">
+</label>
+<label>Preferred start date<input id="start" type="date">
+</label>
+<label class="wide">What do you need?<textarea id=notes placeholder="Duties, working hours or special requests">
+</textarea>
+</label>
+<p>Use a general location. You can review the message in WhatsApp before sending.</p>
+<button>Continue to WhatsApp ↗</button>
+</form>
+</dialog>
+<script src="js/main.js">
+</script>
+</html>
