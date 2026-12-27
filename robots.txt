@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danoty.github.io/shabbies/sitemap.xml
