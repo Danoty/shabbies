@@ -95,3 +95,10 @@ header img{width:min(270px,25vw)}
 #lookup{margin-bottom:14px}
 #process .actions button+button{background:#214f46}
 @media(min-width:761px){.split>*{min-width:0}.split{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+[hidden]{display:none!important}
+.facts{background:#f4dfac;display:flex;align-items:center;justify-content:space-evenly;gap:12px;padding:22px 5%;font-size:15px;flex-wrap:wrap}
+#terms{align-items:start}#terms h2{color:#835719}#consent{width:auto;display:inline}
+#draft{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.6 Arial;background:#eff1e8;padding:18px;border-radius:12px}
+#preview #send{background:#155445}footer a{overflow-wrap:anywhere}
+@media(max-width:760px){.facts{flex-direction:column;text-align:center}.wa{font-size:12px}#terms a{overflow-wrap:anywhere}}
